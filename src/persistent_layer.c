@@ -49,7 +49,7 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
         // If it isn't active, forcefully snap the keymap back to it.
         if (!zmk_keymap_layer_active(target)) {
             LOG_DBG("Debounce complete. Enforcing persistent layer index: %d", target);
-            zmk_keymap_layer_to(target);
+            zmk_keymap_layer_to(target, false);
         }
     }
 

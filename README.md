@@ -48,7 +48,7 @@ Define the behavior in your `.keymap` file or device tree:
 / {
     behaviors {
         pdf: pdf {
-            compatible = "zmk,behaviour-persistent-default-layer";
+            compatible = "zmk,behavior-persistent-default-layer";
             #binding-cells = <1>;
             default-layer = <0>;
         };
@@ -78,7 +78,7 @@ Complete keymap example:
 / {
     behaviors {
         pdf: pdf {
-            compatible = "zmk,behaviour-persistent-default-layer";
+            compatible = "zmk,behavior-persistent-default-layer";
             #binding-cells = <1>;
             default-layer = <0>;
         };

@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-#define DT_DRV_COMPAT zmk_behaviour_persistent_default_layer
+#define DT_DRV_COMPAT zmk_behavior_persistent_default_layer
 
 #include <zephyr/device.h>
 #include <drivers/behavior.h>
